@@ -2,8 +2,8 @@
 class SteamShelfmark < Formula
   desc "Rename games and set their sort order in your local Steam library"
   homepage "https://github.com/metetolga/steam-shelfmark"
-  url "https://github.com/metetolga/steam-shelfmark/archive/refs/tags/v0.5.1.tar.gz"
-  sha256 "a153a05e7a515fcc5f38c671dad8e70d384dc8de3b20b85d1b95816f321c96b5"
+  url "https://github.com/metetolga/steam-shelfmark/archive/refs/tags/v0.6.2.tar.gz"
+  sha256 "ed7139285b4b990fd5249fd5d76bab84bc41a4469d6ebc8a4b08d9afe27cb2a9"
   license "GPL-3.0-or-later"
   head "https://github.com/metetolga/steam-shelfmark.git", branch: "main"
 
